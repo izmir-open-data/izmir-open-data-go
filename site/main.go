@@ -36,7 +36,7 @@ import (
 
 const (
 	repoURL = "https://github.com/AtaCanYmc/izmir-open-data-go"
-	baseURL = "https://atacanymc.com.tr/izmir-open-data-go/"
+	baseURL = "https://izmir-open-data.github.io/izmir-open-data-go/"
 )
 
 //go:embed templates static samples

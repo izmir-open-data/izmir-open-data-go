@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atacanymc.com.tr/izmir-open-data-go/">Web sitesi</a> ·
+  <a href="https://izmir-open-data.github.io/izmir-open-data-go/">Web sitesi</a> ·
   <a href="docs/integration.md">Kılavuz</a> ·
   <a href="docs/endpoints.md">Metotlar</a> ·
   <a href="README.en.md">English</a>
